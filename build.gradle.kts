@@ -30,7 +30,7 @@ dependencies {
   testCompileOnly("org.projectlombok:lombok:1.18.48")
   testAnnotationProcessor("org.projectlombok:lombok:1.18.48")
 
-  compileOnly("org.json:json:20260814")
+  compileOnly("org.json:json:20261213")
   compileOnly("commons-io:commons-io:2.22.0")
 }
 
